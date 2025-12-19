@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bites Restaurant</title>
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #8b0000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        /* Banner */
+        .banner img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        /* Menu Section */
+        .menu {
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .menu-container {
+            background-color: white;
+            width: 60%;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .menu-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .menu-list {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .menu-list ul {
+            list-style: none;
+        }
+
+        .menu-list li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #333;
+            color: white;
+            margin-top: 30px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .menu-container {
+                width: 90%;
+            }
+
+            .menu-list {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .menu-list ul {
+                margin-bottom: 20px;
+            }
+
+            .banner img {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Tasty Bites Restaurant</h1>
+        <p>Delicious food, Cozy Ambience</p>
+    </header>
+
+    <!-- Image Banner -->
+    <section class="banner">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5" alt="Restaurant Food Banner">
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu">
+        <div class="menu-container">
+            <h2>Our Menu</h2>
+
+            <div class="menu-list">
+                <ul>
+                    <li><span>🍕 Margherita Pizza</span><span>$ 250</span></li>
+                    <li><span>🍔 Veg Burger</span><span>$ 180</span></li>
+                    <li><span>🍝 Pasta Alfredo</span><span>$ 220</span></li>
+                    <li><span>🥗 Caesar Salad</span><span>$ 150</span></li>
+                    <li><span>🌮 Tacos</span><span>$ 160</span></li>
+                    <li><span>🍰 Chocolate Cake</span><span>$ 120</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Tasty Bites Restaurant</p>
+    </footer>
+
+</body>
+</html>
